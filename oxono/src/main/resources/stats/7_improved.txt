@@ -1,0 +1,14 @@
+Game Statistics Summary
+Generated at: 2024-11-27T21:13:03.0554602
+----------------------------------------
+Total Games Played: 50
+Games Won: 50
+Games Draw: 0
+Games lost: 0
+Win Rate: 100,00%
+Total Moves: 560
+Average Moves per Game: 11,20
+Total Recursive Calls: 809041731
+Average Recursive Calls per Move: 1444717,38
+Total Execution Time: 2038493 ms
+Average Time per Move: 3640,17 ms

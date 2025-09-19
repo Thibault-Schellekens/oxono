@@ -1,0 +1,14 @@
+Game Statistics Summary
+Generated at: 2024-12-15T11:31:37.886019
+----------------------------------------
+Total Games Played: 0
+Games Won: 0
+Games Draw: 0
+Games lost: 0
+Win Rate: NaN%
+Total Moves: 0
+Average Moves per Game: 0,00
+Total Recursive Calls: 0
+Average Recursive Calls per Move: 0,00
+Total Execution Time: 0 ms
+Average Time per Move: 0,00 ms
